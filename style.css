@@ -1,0 +1,48 @@
+body {
+    position: relative;
+    background-image: url("assets/images/11062b_9ddaa6338cd14259834dce09a9cb27baf000.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.separator {
+    position: relative;
+}
+
+.separator::before {
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 70px;
+    left: 0;
+    top: 30px;
+    bottom: 0;
+    background-color: #ffffff;
+}
+
+.change-img .img-color {
+    display: none;
+}
+
+.change-img:hover .img-black {
+    display: none;
+}
+
+.change-img:hover .img-color {
+    display: block;
+}
+
+.mobile-menu{
+    margin-left: 0;
+    transition: 1000ms;
+}
